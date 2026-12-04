@@ -32,6 +32,7 @@ TODO
   * PyTorch 基金会与阿里云、AMD 联合主办（涵盖 PyTorch、vLLM、DeepSpeed、Ray）
   * [提案征集 CFP](https://www.lfopensource.cn/pytorch-day-china/program/call-for-proposals/) 已开启，截止 11月17日
   * 早鸟票 11月10日开放；议程公布 11月18日；PPT 截止 12月8日
+* 12日: [ModelScope DevCon 2026](https://modelscope.ai/DevCon2026)（[报名](https://luma.com/n7e9rdxb)）- 中国🇨🇳上海·西岸艺术中心 N 馆（免费，名额有限；[X](https://x.com/alibaba_cloud/status/2128328421847507244)）
 
 ## 2027
 
