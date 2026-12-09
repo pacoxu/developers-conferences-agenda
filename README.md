@@ -50,6 +50,10 @@ TODO
 
 ### 4月
 
+* 8-9日: [PyTorch Conference Europe 2027](https://events.linuxfoundation.org/pytorch-conference-europe/) - 荷兰🇳🇱阿姆斯特丹
+  * PyTorch 基金会主办（涵盖 PyTorch、vLLM、DeepSpeed、Ray、Helion、Safetensors）
+  * [议题 CFP](https://sessionize.com/pytorch-conference-europe-2027) 截止 2027年1月10日 23:59 CET（北京时间 1月11日 06:59）；通知 2月2日，议程公布 2月3日
+  * [Poster CFP](https://sessionize.com/pytorch-conference-europe-2027-posters) 截止 2027年2月7日 23:59 CET（北京时间 2月8日 06:59）
 * 28-29日: [AGNTCon + MCPCon 北美 2027](https://events.linuxfoundation.org/agntcon-mcpcon-north-america-2027/) - 美国🇺🇸旧金山
 
 ### 5月
