@@ -14,6 +14,20 @@ TODO
 
 🌐 **[KubeCon + CloudNativeCon 完整列表](./kubecon-list.md)** - 查看 2015-2028 年所有 KubeCon 会议
 
+## 2026
+
+### 12月
+
+* 7-9日: [Open Source Summit Japan 2026](https://events.linuxfoundation.org/open-source-summit-japan-2026/) + [Open Networking & Edge Summit (ONE Summit)](https://events.linuxfoundation.org/open-source-summit-japan-2026/) - 日本🇯🇵东京
+* 10-11日: [2027 WAIC HONG KONG 全球启新盛会](https://global.hk01.com/科技新闻/60414821/waic香港全球启新盛会12月登场-逾50跨国ai巨头汇聚科学园) - 中国香港🇭🇰香港科学园
+* 12日: [PyTorch Day China 2026](https://www.lfopensource.cn/pytorch-day-china/) - 中国🇨🇳北京·阿里巴巴北京朝阳科技园B区
+  * PyTorch 基金会与阿里云、AMD 联合主办（涵盖 PyTorch、vLLM、DeepSpeed、Ray）
+  * [提案征集 CFP](https://www.lfopensource.cn/pytorch-day-china/program/call-for-proposals/) 截止 11月17日
+  * 早鸟票 11月10日开放；议程公布 11月18日；PPT 截止 12月8日
+* 12日: [ModelScope DevCon 2026](https://modelscope.ai/DevCon2026)（[报名](https://luma.com/n7e9rdxb)）- 中国🇨🇳上海·西岸艺术中心 N 馆（免费，名额有限；[X](https://x.com/alibaba_cloud/status/2128328421847507244)）
+* 20日: vLLM Meetup·上海站「聚焦大模型高性能推理的技术与创新」 - 上海·汇能大悦中心 48 楼会议中心（静安区北站街道海宁路1155号）10:00-17:30
+  * vLLM 社区、昇腾社区、全球计算联盟（GCC）联合主办；上午实操体验，下午论坛交流
+
 ## 2027
 
 <img width="1247" height="703" alt="KubeCon + CloudNativeCon 2027 lineup" src="./assets/kubecon-2027-lineup.png" />
