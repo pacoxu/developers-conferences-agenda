@@ -76,6 +76,22 @@
 * 22-23日: [AGNTCon + MCPCon](https://events.linuxfoundation.org/agntcon-mcpcon-north-america/) - 美国🇺🇸圣何塞
 * 27-28日: [ContainerDays & AI Context Singapore](https://www.containerdays.io/containerdays-singapore-2026/) - 新加坡🇸🇬Suntec Singapore（预计 1,000+ 参会者）
 
+### 11月
+
+* 9-12日: [KubeCon + CloudNativeCon 北美 2026](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america-2026/) [议题](https://kubecon-cloudnativecon-north-america-2026.sessionize.com/schedule) - 美国🇺🇸盐湖城
+  * 11月9日同场 [CNCF-hosted Co-located Events](https://cncf-hosted-co-located-events-north-america-2026.sessionize.com/schedule)：Agentics Day (MCP + Agents)、ArgoCon、BackstageCon、CiliumCon、Cloud Native AI + Inference Day、FluxCon、Kubernetes on Edge Day、Observability Day、Open Source SecurityCon、OpenTofu Day、Platform Engineering Day
+* 28日：[KCD 杭州 2026](https://mp.weixin.qq.com/s/grtWlXP-n8Qzd22eu1S4oQ) - 杭州云谷中心
+
+### 12月
+
+* 7-9日: [Open Source Summit Japan 2026](https://events.linuxfoundation.org/open-source-summit-japan-2026/) + [Open Networking & Edge Summit (ONE Summit)](https://events.linuxfoundation.org/open-source-summit-japan-2026/) - 日本🇯🇵东京
+* 10-11日: [2027 WAIC HONG KONG 全球启新盛会](https://global.hk01.com/科技新闻/60414821/waic香港全球启新盛会12月登场-逾50跨国ai巨头汇聚科学园) - 中国香港🇭🇰香港科学园
+* 12日: [PyTorch Day China 2026](https://www.lfopensource.cn/pytorch-day-china/) - 中国🇨🇳北京·阿里巴巴北京朝阳科技园B区
+  * PyTorch 基金会与阿里云、AMD 联合主办（涵盖 PyTorch、vLLM、DeepSpeed、Ray）
+  * [提案征集 CFP](https://www.lfopensource.cn/pytorch-day-china/program/call-for-proposals/) 截止 11月17日
+  * 早鸟票 11月10日开放；议程公布 11月18日；PPT 截止 12月8日
+* 12日: [ModelScope DevCon 2026](https://modelscope.ai/DevCon2026)（[报名](https://luma.com/n7e9rdxb)）- 中国🇨🇳上海·西岸艺术中心 N 馆（免费，名额有限；[X](https://x.com/alibaba_cloud/status/2128328421847507244)）
+
 ## 其他链接
 
 - [返回主页](../../README.md)
